@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-25T04:56:54.849Z",
+  "updatedAt": "2026-11-29T03:40:41.016Z",
   "rowsInSheet": 141,
   "sessionsUsed": 141,
   "rowsSkipped": 0,
   "firstDay": "2026-06-02",
   "lastDay": "2026-11-20",
   "totalMinutes": 19370,
-  "timedSessions": 35,
+  "timedSessions": 34,
   "hourlyWindowDays": 60,
   "daily": {
     "2026-06-02": 121,
@@ -177,32 +177,6 @@
     "Chapter 20 Circles And Volume": 668
   },
   "hourly": {
-    "2026-09-29": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      5,
-      45,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
     "2026-10-05": [
       0,
       0,
