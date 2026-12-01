@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-29T03:40:41.016Z",
-  "rowsInSheet": 141,
-  "sessionsUsed": 141,
+  "updatedAt": "2026-12-01T20:29:16.391Z",
+  "rowsInSheet": 142,
+  "sessionsUsed": 142,
   "rowsSkipped": 0,
   "firstDay": "2026-06-02",
-  "lastDay": "2026-11-20",
-  "totalMinutes": 19370,
-  "timedSessions": 34,
+  "lastDay": "2026-12-01",
+  "totalMinutes": 19443,
+  "timedSessions": 35,
   "hourlyWindowDays": 60,
   "daily": {
     "2026-06-02": 121,
@@ -118,7 +118,8 @@
     "2026-11-17": 230,
     "2026-11-18": 279,
     "2026-11-19": 240,
-    "2026-11-20": 149
+    "2026-11-20": 149,
+    "2026-12-01": 73
   },
   "topics": {
     "Introduction": 35,
@@ -174,7 +175,7 @@
     "Chapter 18 Unit Conversions And Chapter 19": 360,
     "Chapter 19 Angles Triangles And Trigonometry": 890,
     "Chapter 20 Circles And Volume And Error Log Review": 512,
-    "Chapter 20 Circles And Volume": 668
+    "Chapter 20 Circles And Volume": 741
   },
   "hourly": {
     "2026-10-05": [
@@ -1023,6 +1024,32 @@
       40,
       60,
       49,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "2026-12-01": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      50,
+      23,
+      0,
       0,
       0,
       0,
