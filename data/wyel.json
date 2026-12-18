@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-17T23:49:13.683Z",
-  "rowsInSheet": 150,
-  "sessionsUsed": 150,
+  "updatedAt": "2026-12-18T20:30:56.686Z",
+  "rowsInSheet": 151,
+  "sessionsUsed": 151,
   "rowsSkipped": 0,
   "firstDay": "2026-06-02",
-  "lastDay": "2026-12-17",
-  "totalMinutes": 20615,
+  "lastDay": "2026-12-18",
+  "totalMinutes": 20669,
   "timedSessions": 34,
   "hourlyWindowDays": 60,
   "daily": {
@@ -127,7 +127,8 @@
     "2026-12-14": 55,
     "2026-12-15": 20,
     "2026-12-16": 57,
-    "2026-12-17": 138
+    "2026-12-17": 138,
+    "2026-12-18": 54
   },
   "topics": {
     "Introduction": 35,
@@ -145,7 +146,7 @@
     "Error Log Review (Entries 2-22)": 361,
     "Error Log Review (Entry 21)": 156,
     "Chapter 5 - Linear Equalities & Absolute Value": 618,
-    "Error Log Review": 824,
+    "Error Log Review": 878,
     "01 - Introduction to Desmos": 100,
     "Chapter 5 - Additional Problems": 542,
     "Chapter 6 - Exponents & Radicals / Roots": 405,
