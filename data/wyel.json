@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-20T01:15:38.675Z",
+  "updatedAt": "2026-12-21T05:17:37.921Z",
   "rowsInSheet": 151,
   "sessionsUsed": 151,
   "rowsSkipped": 0,
   "firstDay": "2026-06-02",
   "lastDay": "2026-12-18",
   "totalMinutes": 20669,
-  "timedSessions": 32,
+  "timedSessions": 31,
   "hourlyWindowDays": 60,
   "daily": {
     "2026-06-02": 121,
@@ -190,32 +190,6 @@
     "Chapter 21 Wormholes": 155
   },
   "hourly": {
-    "2026-10-21": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      60,
-      60,
-      60,
-      51,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
     "2026-10-22": [
       0,
       0,
