@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-27T20:10:19.972Z",
+  "updatedAt": "2026-12-27T23:58:32.522Z",
   "rowsInSheet": 158,
   "sessionsUsed": 158,
   "rowsSkipped": 0,
   "firstDay": "2026-06-02",
   "lastDay": "2026-12-27",
-  "totalMinutes": 21407,
+  "totalMinutes": 21478,
   "timedSessions": 30,
   "hourlyWindowDays": 60,
   "daily": {
@@ -135,7 +135,7 @@
     "2026-12-24": 190,
     "2026-12-25": 95,
     "2026-12-26": 200,
-    "2026-12-27": 70
+    "2026-12-27": 141
   },
   "topics": {
     "Introduction": 35,
@@ -961,8 +961,8 @@
       0,
       0,
       50,
-      20,
-      0,
+      60,
+      31,
       0,
       0,
       0,
