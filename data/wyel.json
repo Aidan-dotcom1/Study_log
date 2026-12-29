@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-28T16:22:22.696Z",
+  "updatedAt": "2026-12-29T00:43:00.411Z",
   "rowsInSheet": 160,
   "sessionsUsed": 159,
   "rowsSkipped": 1,
   "firstDay": "2026-06-02",
   "lastDay": "2026-12-28",
-  "totalMinutes": 21548,
-  "timedSessions": 30,
+  "totalMinutes": 21595,
+  "timedSessions": 29,
   "hourlyWindowDays": 60,
   "daily": {
     "2026-06-02": 121,
@@ -136,7 +136,7 @@
     "2026-12-25": 95,
     "2026-12-26": 200,
     "2026-12-27": 141,
-    "2026-12-28": 70
+    "2026-12-28": 117
   },
   "topics": {
     "Introduction": 35,
@@ -154,7 +154,7 @@
     "Error Log Review (Entries 2-22)": 361,
     "Error Log Review (Entry 21)": 156,
     "Chapter 5 - Linear Equalities & Absolute Value": 618,
-    "Error Log Review": 1895,
+    "Error Log Review": 1942,
     "01 - Introduction to Desmos": 100,
     "Chapter 5 - Additional Problems": 542,
     "Chapter 6 - Exponents & Radicals / Roots": 405,
@@ -198,32 +198,6 @@
     "Chapter 21 Wormholes": 155
   },
   "hourly": {
-    "2026-10-29": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      25,
-      60,
-      60,
-      60,
-      36,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
     "2026-10-30": [
       0,
       0,
@@ -960,8 +934,8 @@
       0,
       0,
       15,
-      55,
-      0,
+      60,
+      42,
       0,
       0,
       0,
